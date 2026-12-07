@@ -7,7 +7,7 @@ const CONFIG = {
   // Instagram username, without the @. Example: "gunjan.fitness"
   instagram: "fit_with_gunjan",
   // Email address. Example: "hello@example.com"
-  email: "gunjam.mandloi@gmail.com",
+  email: "gunjan.mandloi@gmail.com",
 };
 
 /* =========================================================

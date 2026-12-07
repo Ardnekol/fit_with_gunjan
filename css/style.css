@@ -113,10 +113,10 @@ h1, h2, h3 {
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .logo {
-  display: inline-flex; align-items: baseline; gap: 0.18rem;
-  font-family: var(--font-display); font-size: 1.65rem; letter-spacing: 0.06em; line-height: 1;
+  display: inline-flex; align-items: baseline;
+  font-family: var(--font-display); font-size: 1.65rem; letter-spacing: 0.04em; line-height: 1; white-space: nowrap;
 }
-.logo-dot { width: 0.3em; height: 0.3em; background: var(--accent); border-radius: 2px; }
+.logo-us { color: var(--accent); }
 .nav-links { display: flex; align-items: center; gap: 1.75rem; font-size: 0.9rem; font-weight: 500; }
 .nav-links a:not(.btn) { color: var(--muted); transition: color 0.2s; }
 .nav-links a:not(.btn):hover { color: var(--text); }
