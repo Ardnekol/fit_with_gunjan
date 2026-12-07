@@ -3,11 +3,11 @@
    ========================================================= */
 const CONFIG = {
   // WhatsApp number with country code, digits only. Example: "919876543210"
-  whatsappNumber: "",
+  whatsappNumber: "919630145598",
   // Instagram username, without the @. Example: "gunjan.fitness"
-  instagram: "",
+  instagram: "fit_with_gunjan",
   // Email address. Example: "hello@example.com"
-  email: "",
+  email: "gunjam.mandloi@gmail.com",
 };
 
 /* =========================================================
@@ -146,6 +146,12 @@ const CONFIG = {
     a.href = url;
     if (!url.startsWith("mailto:")) { a.target = "_blank"; a.rel = "noopener"; }
   });
+  if (waNumber) {
+    const local = waNumber.slice(-10);
+    const cc = waNumber.slice(0, -10);
+    $('[data-handle="whatsapp"]').textContent =
+      waNumber.length > 10 ? `+${cc} ${local.slice(0, 5)} ${local.slice(5)}` : `+${waNumber}`;
+  }
   if (igHandle) $('[data-handle="instagram"]').textContent = `@${igHandle}`;
   if (email) $('[data-handle="email"]').textContent = email;
 
