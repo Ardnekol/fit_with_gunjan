@@ -5,9 +5,9 @@ const CONFIG = {
   // WhatsApp number with country code, digits only. Example: "919876543210"
   whatsappNumber: "919630145598",
   // Instagram username, without the @. Example: "gunjan.fitness"
-  instagram: "fit_with_gunjan",
+  instagram: "fit_with_gunman",
   // Email address. Example: "hello@example.com"
-  email: "gunjan.mandloi@gmail.com",
+  email: "fitwithgunjan@gmail.com",
 };
 
 /* =========================================================
