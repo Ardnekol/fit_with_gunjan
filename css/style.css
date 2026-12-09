@@ -297,6 +297,25 @@ h1, h2, h3 {
 .card-link svg { width: 18px; height: 18px; transition: transform 0.2s var(--ease); }
 .card-link:hover svg { transform: translateX(4px); }
 
+.program-card--wide {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: auto 1fr auto; gap: 2.5rem; align-items: center;
+  background: linear-gradient(120deg, rgba(255, 106, 43, 0.13), rgba(255, 106, 43, 0) 55%), var(--surface);
+  border-color: rgba(255, 106, 43, 0.35);
+}
+.program-card--wide .program-num { margin-bottom: 0; }
+.program-card--wide p { max-width: 46rem; margin-bottom: 0; }
+.program-card--wide .tags { margin-bottom: 1.25rem; }
+.program-wide-side { display: flex; flex-direction: column; align-items: flex-start; }
+.program-badge {
+  display: inline-block; margin-bottom: 0.85rem; padding: 0.3rem 0.75rem; border-radius: 999px;
+  background: var(--accent); color: var(--accent-ink);
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+}
+@media (max-width: 900px) {
+  .program-card--wide { grid-template-columns: 1fr; gap: 1.25rem; align-items: start; }
+}
+
 @media (max-width: 1100px) { .program-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px)  { .program-grid { grid-template-columns: 1fr; } }
 
